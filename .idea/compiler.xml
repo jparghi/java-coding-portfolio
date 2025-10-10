@@ -3,6 +3,7 @@
   <component name="CompilerConfiguration">
     <excludeFromCompile>
       <file url="file://$PROJECT_DIR$/src/Concepets/java/com/jparghi/conepts/spring/LocaleValidationFilter.java" />
+      <file url="file://$PROJECT_DIR$/src/learning/phase1/week1/week1_bugs/InputBug.java" />
     </excludeFromCompile>
     <annotationProcessing>
       <profile name="Maven default annotation processors profile" enabled="true">
