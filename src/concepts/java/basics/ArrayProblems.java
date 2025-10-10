@@ -1,4 +1,4 @@
-package src.concepts.java.basics.ArrayProblems;
+package concepts.java.basics;
 
 import java.util.Arrays;
 
